@@ -24,3 +24,8 @@ mvn spring-boot:run
 
 Service runs on `http://localhost:8081`
 H2 Console: `http://localhost:8081/h2-console`
+
+Swagger UI: `http://localhost:8081/swagger-ui.html`
+OpenAPI JSON: `http://localhost:8081/v3/api-docs`
+
+In Codespaces, forward port 8081 and open the forwarded URL with the same paths.
