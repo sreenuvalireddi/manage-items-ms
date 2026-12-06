@@ -6,5 +6,5 @@
       "extensions": ["vscjava.vscode-java-pack"]
     }
   },
-  "forwardPorts": [8080]
+  "forwardPorts": [8081]
 }
